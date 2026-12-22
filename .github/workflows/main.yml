@@ -29,7 +29,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: ZIP dosyasini ac
-        run: unzip -q DEPO_SAYIM_GUNCELLEME_2_2_BENIM_DEPOM_ENTER_KLAVYE_SAYIM_LISTESI.zip -d kaynak
+        run: unzip -q BENIM_DEPOM_2_2_DUZELTILMIS.zip -d kaynak
 
       - name: Android APK olustur
         shell: bash
