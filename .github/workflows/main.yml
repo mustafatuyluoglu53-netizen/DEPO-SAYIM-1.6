@@ -29,7 +29,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: ZIP dosyasini ac
-        run: unzip -q DEPO_SAYIM_GUNCELLEME_1_9_MAL_KABUL_TASARIM_MIKTAR_DUZELTME.zip -d kaynak
+        run: unzip -q DEPO_SAYIM_GUNCELLEME_2_0_MAL_KABUL_MIKTAR_DUZELTME.zip -d kaynak
 
       - name: Android APK olustur
         shell: bash
@@ -47,5 +47,5 @@ jobs:
       - name: APK dosyasini kaydet
         uses: actions/upload-artifact@v4
         with:
-          name: DEPO-SAYIM-APK-1.9-MAL-KABUL-DUZELTME
+          name: DEPO-SAYIM-APK-2.0-MAL-KABUL-DUZELTME
           path: kaynak/depo-sayim/app/build/outputs/apk/debug/app-debug.apk
