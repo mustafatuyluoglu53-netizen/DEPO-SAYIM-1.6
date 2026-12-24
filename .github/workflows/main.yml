@@ -29,7 +29,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: ZIP dosyasini ac
-        run: unzip -q BENIM_DEPOM_3_2_ARSIV_LISTESI_DUZENLEME.zip -d kaynak
+        run: unzip -q BENIM_DEPOM_3_2_ARSIV_LISTESI_DUZENLEME-1.zip -d kaynak
         
       - name: Android APK olustur
         shell: bash
