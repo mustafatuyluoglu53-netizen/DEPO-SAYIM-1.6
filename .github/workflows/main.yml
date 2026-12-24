@@ -29,7 +29,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: ZIP dosyasini ac
-        run: unzip -q BENIM_DEPOM_2_5_TAM_EKRAN_TX_DUZELTME.zip -d kaynak
+        run: unzip -q BENIM_DEPOM_2_5_TAM_EKRAN_TX_DUZELTME_V2.zip -d kaynak
         
       - name: Android APK olustur
         shell: bash
