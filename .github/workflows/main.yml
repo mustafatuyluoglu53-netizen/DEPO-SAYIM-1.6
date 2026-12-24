@@ -29,8 +29,8 @@ jobs:
           gradle-version: '8.9'
 
       - name: ZIP dosyasini ac
-        run: unzip -q BENIM_DEPOM_2_3_ISLEM_LISTESI_TASARIMI.zip -d kaynak
-
+        run: unzip -q BENIM_DEPOM_2_4_ARSIV_SISTEMI.zip -d kaynak
+        
       - name: Android APK olustur
         shell: bash
         run: |
@@ -47,5 +47,5 @@ jobs:
       - name: APK dosyasini kaydet
         uses: actions/upload-artifact@v4
         with:
-          name: BENIM-DEPOM-APK-2.3
+          name: BENIM-DEPOM-APK-2.4
           path: kaynak/depo-sayim/app/build/outputs/apk/debug/app-debug.apk
